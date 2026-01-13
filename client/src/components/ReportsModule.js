@@ -7,7 +7,7 @@ import { fetchFees } from '../actions/feesActions';
 import axios from 'axios';
 
 // Set base URL for development
-axios.defaults.baseURL = 'http://localhost:5000';
+axios.defaults.baseURL = 'https://school-erp-1p9x.onrender.com';
 
 const ReportsModule = () => {
   const dispatch = useDispatch();
@@ -42,7 +42,7 @@ const ReportsModule = () => {
         responseType: 'blob',
       };
 
-      let url = `/api/reports/${type}`;
+      let url = `https://school-erp-1p9x.onrender.com/api/reports/${type}`;
       if (className) {
         url += `/${className}`;
       }
